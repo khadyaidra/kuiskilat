@@ -1,0 +1,101 @@
+{
+ "users": [
+  {
+   "id": "850aa310cc8e",
+   "username": "admin",
+   "name": "Administrator",
+   "role": "admin",
+   "salt": "0a58dd7864b8e344",
+   "hash": "d1a008c0bf0e338fade8dc0a6ce05e74e0397e81d330d190532994e6ab6e9a13",
+   "active": true,
+   "created": 1796285058470
+  },
+  {
+   "id": "9f963ccc6bcd",
+   "username": "guru",
+   "name": "Guru Demo",
+   "role": "teacher",
+   "salt": "89c4724f91e8f956",
+   "hash": "13c5927cd519291df376f3129d938070bb71274ffd7b74d3b178ca272ebc57a1",
+   "active": true,
+   "created": 1796285058523
+  },
+  {
+   "id": "41ec8a6d1b6d",
+   "username": "milemox",
+   "name": "mila",
+   "role": "player",
+   "salt": "af9c6b83bd83a456",
+   "hash": "eebaec2fbfc0b1a4cce26a5c13b8c1205e9a6df181288699dfa9b52bec6d78f6",
+   "active": true,
+   "created": 1796285203261
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "7a7376f59654",
+   "ownerId": "9f963ccc6bcd",
+   "title": "AI dalam Asesmen Digital",
+   "timer": 20,
+   "created": 1796285058523,
+   "questions": [
+    {
+     "q": "Apa tujuan \"Pernyataan Pemanfaatan AI\" pada asesmen?",
+     "o": [
+      "Melarang semua AI",
+      "Menjelaskan apa yang boleh dan wajib dilaporkan terkait AI",
+      "Menambah nilai",
+      "Mengganti guru"
+     ],
+     "a": 1,
+     "e": "Aturan AI menjadi transparan bagi siswa."
+    },
+    {
+     "q": "Tools yang cocok untuk kuis interaktif:",
+     "o": [
+      "Quizizz",
+      "Notepad",
+      "Paint",
+      "Calculator"
+     ],
+     "a": 0,
+     "e": "Quizizz, Google Forms, H5P, Moodle Quiz."
+    },
+    {
+     "q": "Menyalin jawaban AI tanpa melaporkan melanggar…",
+     "o": [
+      "Efisiensi",
+      "Integritas akademik",
+      "Format file",
+      "Kecepatan internet"
+     ],
+     "a": 1,
+     "e": ""
+    },
+    {
+     "q": "Langkah menjaga integritas akademik di asesmen digital:",
+     "o": [
+      "Soal diacak & waktu dibatasi",
+      "Soal dibagikan dulu",
+      "Tanpa batas waktu",
+      "Jawaban dibagikan"
+     ],
+     "a": 0,
+     "e": ""
+    },
+    {
+     "q": "LEVEL AIAS menggambarkan…",
+     "o": [
+      "Kecepatan komputer",
+      "Tingkat izin penggunaan AI",
+      "Jumlah soal",
+      "Jenis font"
+     ],
+     "a": 1,
+     "e": "AI Assessment Scale."
+    }
+   ]
+  }
+ ],
+ "results": []
+}

@@ -1,0 +1,9 @@
+{
+  "name": "kuiskilat",
+  "version": "1.0.0",
+  "description": "Kuis live ala Kahoot/Quizizz dengan peran admin, guru, dan pemain",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
